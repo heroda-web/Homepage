@@ -87,6 +87,16 @@ position:relative;
 color: #1B0123;
 margin: 0;
 }
+h3{
+  font-family: "neue-haas-grotesk-display", sans-serif;
+font-weight: 900;
+font-style: normal;
+font-size:60px;
+text-align: center;
+position:relative;
+right: 90px;
+color: #1B0123;
+}
 .sleeves{
     background-color: #6F062E;
     padding: 10px;
@@ -149,7 +159,7 @@ margin: 0;
     margin: 0px;
       display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
 }
 .chart button {
   background-color: #1B0123; /* dark purple */
@@ -165,9 +175,23 @@ font-style: normal;
   background-color: #F2E7DC;
   color: #1B0123;
 }
+
 #calendar img {
   width: 100%;
   max-width: 600px;
+}
+.calendar-row {
+  display: flex;
+  align-items: center;   
+  gap: 40px;             
+}
+
+#calendar {
+  flex: 1;
+}
+
+.slogan {
+  flex: 1;
 }
 .merch{
      background-color:#F2E7DC;
@@ -175,13 +199,25 @@ font-style: normal;
     margin: 0px;
     border: solid 1px;
 }
-.items{
+.items {
   background-color:#F2E7DC;
-    margin: 0px;
-    padding: 10px;
-    display: flex;
-  flex-direction: row;
+  margin: 0px;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;  
+  justify-content: center;
 }
+
+.items > div {
+  width: 30%;        
+}
+
+.item4 {
+  width: 100%; 
+  position: relative;
+  top: 70px;      
+}
+
 .img-wrap {
   position: relative;
   width: 460px;
